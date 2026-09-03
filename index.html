@@ -130,13 +130,13 @@ var _hmt = _hmt || [];
         // 确保侧边栏支持折叠
         sidebar: {
             auto: true,
-            collapse: true  // 关键：启用折叠功能
+            collapse: true, // 关键：启用折叠功能
         },
         alias: {
             '.*?/awesome':
                 'https://raw.githubusercontent.com/docsifyjs/awesome-docsify/master/README.md',
-
             '/.*/_navbar.md': '/_navbar.md',
+            '/.*/_sidebar.md': '/_sidebar.md',
             '/zh-cn/(.*)':
                 'https://cdn.jsdelivr.net/gh/docsifyjs/docs-zh@main/$1',
         },
