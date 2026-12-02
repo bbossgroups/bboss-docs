@@ -49,7 +49,7 @@ try {
 <dependency>
     <groupId>com.bbossgroups</groupId>
     <artifactId>bboss-util</artifactId>
-    <version>6.3.5</version>
+    <version>6.3.6</version>
 </dependency>
 ```
 

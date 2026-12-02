@@ -16,12 +16,12 @@
 <dependency>
    <groupId>com.bbossgroups</groupId>
    <artifactId>bboss-ai-flow</artifactId>
-   <version>6.5.5</version>
+   <version>6.5.6</version>
 </dependency>
 ```
 如果是gradle工程，导入方法如下：
 ```groovy
-api 'com.bbossgroups:bboss-ai-flow: 6.5.5'
+api 'com.bbossgroups:bboss-ai-flow: 6.5.6'
 ```
 ## 1. 功能概述
 
